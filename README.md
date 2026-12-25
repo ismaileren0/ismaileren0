@@ -1,11 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="840" alt="İsmail Eren, beside a map of modelled wildfire risk in Antalya from April to July 2026">
-</picture>
+# Hi, I'm İsmail Eren
 
 I'm a computer engineering student at Mehmet Akif Ersoy University. I work mostly with data, machine learning and the web, and I like turning raw data into something you can look at and use.
-
-The map shows wildfire risk in Antalya, from the first project below. Red is the highest risk.
 
 ## Projects
 
