@@ -1,9 +1,27 @@
-<h1 align="center">Hi 👋, I'm İsmail Eren</h1>
-- 📫 How to reach me **erenuruc001@gmail.com**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="840" alt="İsmail Eren, beside a map of modelled wildfire risk in Antalya from April to July 2026">
+</picture>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+I build tools that turn raw data into something you can look at and use.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+The map above comes from [**my Antalya wildfire risk project**](https://github.com/ismaileren0/antalya-yangin-riski), with red marking the highest risk. It joins satellite, weather and fire data on a 1 km grid. In September and October 2026, months the model had not trained on, 58% of the cells that burned were in the fifth it rated riskiest. A hand-written formula managed 46%.
+
+## Projects
+
+<a href="https://github.com/ismaileren0/erasmus_internship_llm_analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/erasmus-dark.svg"><img src="assets/erasmus-light.svg" width="394" alt="Erasmus internship finder: scrapes and ranks 443 postings with a local LLM. The model made up 15% of the skills it listed, so each one is checked against the posting."></picture></a>
+<a href="https://github.com/ismaileren0/nasa_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nasa-dark.svg"><img src="assets/nasa-light.svg" width="394" alt="Abandoned but not Forgotten: a 3D atlas of the hardware NASA left on the Moon and Mars, with 13 sites at their true coordinates. NASA Space Apps Challenge."></picture></a>
+<a href="https://github.com/ismaileren0/knightCAT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/knightcat-dark.svg"><img src="assets/knightcat-light.svg" width="394" alt="KnightCat: an endless runner you play with your hand. Raise your palm to the camera to jump, lower it to duck. Keyboard works too."></picture></a>
+<a href="https://github.com/ismaileren0/med-track-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/medtrack-dark.svg"><img src="assets/medtrack-light.svg" width="394" alt="MEDtrack: medication reminders, side-effect tracking and blood test history in one page, with AI suggestions from the Gemini API."></picture></a>
+
+[Play KnightCat in your browser](https://knightcat-delta.vercel.app/)
+
+## Tools
+
+**In these projects:** Python, pandas, scikit-learn, Streamlit, Selenium, Ollama, JavaScript, three.js, HTML and CSS
+
+**Also:** C++, Arduino, Django, Flutter, PostgreSQL, Git
+
+## Contact
+
+[erenuruc001@gmail.com](mailto:erenuruc001@gmail.com)
